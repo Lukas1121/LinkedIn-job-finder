@@ -1,0 +1,41 @@
+# Config (contains API key and personal paths)
+config.json
+
+# Prompt (contains personal CV context)
+prompt.md
+
+# CVs
+cvs/
+
+# Job data
+jobs.json
+
+# Logs
+*.log
+linkedin_debug.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# geckodriver binary
+geckodriver.exe
+geckodriver
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

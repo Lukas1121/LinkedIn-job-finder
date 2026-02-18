@@ -1,0 +1,24 @@
+{
+    "anthropic_api_key": "sk-ant-xxxxx",
+    "model": "claude-sonnet-4-20250514",
+    "cv_paths": [
+        "cvs/my_cv_english.pdf",
+        "cvs/my_cv_danish.pdf"
+    ],
+    "relevance_criteria": "Describe what kind of jobs you're looking for. Include: target roles, key skills, location preferences, industries, and anything that helps the AI judge relevance.",
+    "linkedin": {
+        "firefox_profile_path": "REPLACE_WITH_YOUR_FIREFOX_PROFILE_PATH",
+        "firefox_binary_path": "C:/Program Files/Mozilla Firefox/firefox.exe",
+        "geckodriver_path": "geckodriver.exe",
+        "geo_id": "101286674",
+        "searches": [
+            {"keyword": "IT support", "geo_id": "101286674"},
+            {"keyword": "cloud engineer", "geo_id": "101286674"}
+        ],
+        "max_pages_per_search": 5
+    },
+    "output": {
+        "jobs_file": "jobs.json",
+        "log_file": "jobfinder.log"
+    }
+}
