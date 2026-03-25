@@ -144,7 +144,7 @@ python main.py --list
 
 # Combine flags
 python main.py -k "DevOps" --search-only
-python main.py --suggested --max-suggested 30
+python main.py --suggested --max-suggested 60
 ```
 
 ## Output

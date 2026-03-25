@@ -17,6 +17,27 @@
         ],
         "max_pages_per_search": 5
     },
+    "thehub": {
+        "max_pages_per_search": 3,
+        "request_delay": 1.5,
+        "searches": [
+            {"keyword": "cloud engineer", "location": "Aarhus"},
+            {"keyword": "IT consultant", "location": "Aarhus"}
+        ]
+    },
+    "itjobbank": {
+        "max_pages_per_search": 3,
+        "request_delay": 1.5,
+        "searches": [
+            {"keyword": "cloud engineer", "region": "region-midtjylland"},
+            {"keyword": "IT administrator", "region": "region-midtjylland"},
+            {"region": "region-midtjylland"}
+        ],
+        "searches_copenhagen": [
+            {"keyword": "cloud engineer", "region": "region-hovedstaden"},
+            {"region": "region-hovedstaden"}
+        ]
+    },
     "output": {
         "jobs_file": "jobs.json",
         "log_file": "jobfinder.log"
